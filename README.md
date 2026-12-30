@@ -17,10 +17,11 @@ A Spotify-inspired music player website built to practice frontend web developme
 - HTML5
 - CSS3
 
-
 ## 📸 Screenshots
-![Spotify clone-screenshot-1](Screenshot 2026-12-30 101735.png)
-![Spotify clone-screenshot-2](Screenshot (30).png)
+
+![Spotify Clone Screenshot 1](https://github.com/pallavee1505/spotify-clone/blob/9d3d64799d206760632a06545d656f3c133990b2/Screenshot%202026-12-30%20101735.png)
+
+![Spotify Clone Screenshot 2](https://github.com/pallavee1505/spotify-clone/blob/9d3d64799d206760632a06545d656f3c133990b2/Screenshot%20(30).png)
 
 ## 🚀 How to Run
 
