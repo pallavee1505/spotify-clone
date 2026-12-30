@@ -19,8 +19,8 @@ A Spotify-inspired music player website built to practice frontend web developme
 
 
 ## 📸 Screenshots
-
-
+![Spotify clone-screenshot-1](Screenshot 2026-12-30 101735.png)
+![Spotify clone-screenshot-2](Screenshot (30).png)
 
 ## 🚀 How to Run
 
