@@ -10,13 +10,13 @@ A Spotify-inspired music player website built to practice frontend web developme
 - Music player interface.
 - Playlist and album sections.
 - Navigation sidebar.
-- Responsive design (if implemented).
+  
 
 ## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
-- JavaScript
+
 
 ## 📸 Screenshots
 
