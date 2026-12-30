@@ -1,5 +1,5 @@
 # spotify-clone
-a spotify inspired music player built using HTML, CSS and JavaScript.
+a spotify inspired music player built using HTML and css
 # 🎵 Spotify Clone
 
 A Spotify-inspired music player website built to practice frontend web development. This project recreates the look and feel of Spotify with a simple and user-friendly interface.
